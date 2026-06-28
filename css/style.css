@@ -1,0 +1,75 @@
+h2{ background-color: maroon;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align:left; 
+}
+h1{
+    margin-top: 0;
+}
+header{
+    background-color: maroon;
+    padding: 15px;
+}
+
+nav{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+body{
+font-size: 30px;
+margin: 0;
+padding: 0;
+}
+
+.container1e{
+width: 600px;
+margin-left: 50px;
+}
+
+.caixa-gigante1{
+display: flex;
+align-items: flex-start;
+gap: 150px;
+}
+
+.container1d{
+width: 500px;
+margin-bottom: 15px;
+}
+
+.caixa-gigante2{
+display: flex;
+align-items: flex-start;
+gap: 150px;
+}
+.container2e{
+width: 600px;
+margin-left: 50px;
+}
+.container2d{
+width: 500px;
+margin-bottom: 15px;
+}
+.conteudo{
+    position: relative;
+}
+
+.linha-vertical{
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 2px;
+    background-color: black;
+}
+hr{
+    border: none;
+    height: 2px;
+    background-color: black;
+}
